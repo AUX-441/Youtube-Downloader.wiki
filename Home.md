@@ -1,0 +1,2 @@
+Welcome to the Youtube-Downloader wiki!
+YTDownloader is a Python tool for downloading YouTube videos, including Shorts, using multiple cookies.txt files for authentication. It relies on the powerful yt-dlp backend, making it ideal for accessing private or region-locked content.
